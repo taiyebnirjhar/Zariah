@@ -1,29 +1,30 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title:
-    "MnT Technologies, INC - Database, Cloud Migration & Cybersecurity Services",
+  title: "Zariah – Zakat & Charity Made Simple",
   description:
-    "Professional database services, cloud migration, cybersecurity, and system administration support for enterprises.",
+    "Zariah helps you give zakat in phases with ease. A trusted way to manage charity, stay consistent, and make an impact.",
   icons: {
     icon: "/favicon.ico", // main favicon
     shortcut: "/favicon.ico",
+    apple: "/apple-touch-icon.png",
   },
   openGraph: {
-    title: "MnT Technologies, INC",
+    title: "Zariah – Zakat & Charity Made Simple",
     description:
-      "Professional database services, cloud migration, cybersecurity, and system administration support for enterprises.",
-    url: "https://www.mnttechnologies.com",
-    siteName: "MnT Technologies, INC",
+      "Give zakat in phases, manage your sadaqah, and create lasting impact with Zariah.",
+    url: "https://www.zariah.app",
+    siteName: "Zariah",
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "MnT Technologies, INC",
+    title: "Zariah – Zakat & Charity Made Simple",
     description:
-      "Professional database, cloud migration & cybersecurity services.",
-    site: "https://github.com/taiyebnirjhar", // your GitHub profile instead of @creator
+      "Zariah helps you give zakat in phases and manage your charity with trust and ease.",
+    site: "https://github.com/taiyebnirjhar", // your GitHub or Twitter handle
+    creator: "@zariah_app", // placeholder, update once you create official handle
   },
 };
 
